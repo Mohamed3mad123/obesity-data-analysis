@@ -128,23 +128,28 @@
       </div>
 
       <!-- Navigation Links -->
-      <nav class="hidden md:flex items-center space-x-6 text-sm font-medium">
+      <nav class="hidden md:flex items-center space-x-5 text-sm font-medium">
         <a href="#overview" class="hover:text-cyan-400 transition-colors">Overview</a>
-        <a href="#workflow" class="hover:text-cyan-400 transition-colors">Workflow & Status</a>
-        <a href="#analytics" class="hover:text-cyan-400 transition-colors">Data Trends</a>
-        <a href="#team" class="hover:text-cyan-400 transition-colors">Team Members</a>
-        <a href="#tech" class="hover:text-cyan-400 transition-colors">Tech Stack</a>
+        <a href="#story" class="hover:text-cyan-400 transition-colors">Data Story</a>
+        <a href="#workflow" class="hover:text-cyan-400 transition-colors">Workflow</a>
+        <a href="#dashboards" class="hover:text-cyan-400 transition-colors">Dashboards</a>
+        <a href="#analytics" class="hover:text-cyan-400 transition-colors">Trends</a>
+        <a href="#team" class="hover:text-cyan-400 transition-colors">Team</a>
       </nav>
 
       <!-- Action Buttons -->
-      <div class="flex items-center space-x-3">
-        <a href="SQL_README.md" class="hidden sm:inline-flex items-center space-x-2 px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-cyan-500/10 text-cyan-400 border border-cyan-500/30 hover:bg-cyan-500/20 hover:border-cyan-400 transition-all">
+      <div class="flex items-center space-x-2.5">
+        <a href="DASHBOARD_README.md" class="hidden sm:inline-flex items-center space-x-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 hover:bg-emerald-500/20 hover:border-emerald-400 transition-all">
+          <i class="fa-solid fa-chart-pie"></i>
+          <span>Dashboard Docs</span>
+        </a>
+        <a href="SQL_README.md" class="hidden lg:inline-flex items-center space-x-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg bg-cyan-500/10 text-cyan-400 border border-cyan-500/30 hover:bg-cyan-500/20 hover:border-cyan-400 transition-all">
           <i class="fa-solid fa-book-open"></i>
           <span>SQL Docs</span>
         </a>
-        <a href="ROW_DATA_README.md" class="inline-flex items-center space-x-2 px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-gradient-to-r from-cyan-500 to-blue-600 text-slate-950 font-bold hover:brightness-110 shadow-lg shadow-cyan-500/20 transition-all">
+        <a href="ROW_DATA_README.md" class="inline-flex items-center space-x-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg bg-gradient-to-r from-cyan-500 to-blue-600 text-slate-950 font-bold hover:brightness-110 shadow-lg shadow-cyan-500/20 transition-all">
           <i class="fa-solid fa-folder-open"></i>
-          <span>Raw Datasets</span>
+          <span>Datasets</span>
         </a>
       </div>
     </div>
@@ -153,7 +158,7 @@
   <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-16">
 
     <!-- HERO SECTION -->
-    <section id="overview" class="relative pt-6 pb-10">
+    <section id="overview" class="relative pt-6 pb-8">
       
       <!-- Decorative Glow Orbs -->
       <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
@@ -162,22 +167,22 @@
       <div class="text-center max-w-4xl mx-auto space-y-6">
         
         <!-- DEPI Group Badge -->
-        <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full glass-card border border-cyan-500/30 text-xs font-mono text-cyan-300">
+        <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full glass-card border border-emerald-500/40 text-xs font-mono text-emerald-300">
           <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-          <span>Track: Professional Data Analyst | Group: CLS GIZ5_DAT3_G1</span>
+          <span>Track: Professional Data Analyst | Group: CLS GIZ5_DAT3_G1 • Capstone Completed</span>
         </div>
 
         <!-- Main Title -->
         <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight">
-          Comparative Analysis of <br>
+          Obesity: Lifestyle, <br>
           <span class="bg-gradient-to-r from-cyan-400 via-teal-300 to-indigo-400 bg-clip-text text-transparent neon-text-cyan">
-            Obesity & Health Dynamics
+            Economy &amp; Diabetes
           </span>
         </h1>
 
         <!-- Subtitle -->
         <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl mx-auto">
-          An in-depth data analytics initiative exploring multi-decade epidemiological and socioeconomic trends 
+          An end-to-end data analytics &amp; business intelligence capstone exploring epidemiological, behavioral, and socioeconomic dynamics 
           across <strong class="text-cyan-300">Egypt</strong>, <strong class="text-cyan-300">Japan</strong>, and the <strong class="text-cyan-300">United States</strong> (2000–2022).
         </p>
 
@@ -191,20 +196,74 @@
           <div class="glass-card glass-card-hover p-4 rounded-2xl text-center border-t-2 border-t-teal-400">
             <div class="text-3xl font-black text-teal-400 font-mono">22 Yrs</div>
             <div class="text-xs text-slate-400 font-medium uppercase tracking-wider mt-1">Timeline Scope</div>
-            <div class="text-[10px] text-teal-400/70 mt-0.5">2000 – 2022 Data</div>
+            <div class="text-[10px] text-teal-400/70 mt-0.5">2000 – 2022 (+2030 Forecast)</div>
+          </div>
+          <div class="glass-card glass-card-hover p-4 rounded-2xl text-center border-t-2 border-t-purple-400">
+            <div class="text-3xl font-black text-purple-400 font-mono">5 Pages</div>
+            <div class="text-xs text-slate-400 font-medium uppercase tracking-wider mt-1">BI Dashboards</div>
+            <div class="text-[10px] text-purple-400/70 mt-0.5">Tableau &amp; Power BI</div>
           </div>
           <div class="glass-card glass-card-hover p-4 rounded-2xl text-center border-t-2 border-t-emerald-400">
-            <div class="text-3xl font-black text-emerald-400 font-mono">5+</div>
-            <div class="text-xs text-slate-400 font-medium uppercase tracking-wider mt-1">Key Indicators</div>
-            <div class="text-[10px] text-emerald-400/70 mt-0.5">BMI, GDP, Diabetes...</div>
-          </div>
-          <div class="glass-card glass-card-hover p-4 rounded-2xl text-center border-t-2 border-t-amber-400">
-            <div class="text-3xl font-black text-amber-400 font-mono">Stage 3/4</div>
-            <div class="text-xs text-slate-400 font-medium uppercase tracking-wider mt-1">Current Progress</div>
-            <div class="text-[10px] text-amber-400/70 mt-0.5">SQL Modeling & ETL</div>
+            <div class="text-3xl font-black text-emerald-400 font-mono">Stage 4/4</div>
+            <div class="text-xs text-slate-400 font-medium uppercase tracking-wider mt-1">Project Status</div>
+            <div class="text-[10px] text-emerald-400/70 mt-0.5">100% Completed</div>
           </div>
         </div>
 
+      </div>
+    </section>
+
+    <!-- ANALYTICAL STORYTELLING CHAPTERS -->
+    <section id="story" class="space-y-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-800 pb-4">
+        <div>
+          <div class="inline-flex items-center space-x-2 text-xs font-mono text-cyan-400 uppercase tracking-widest">
+            <i class="fa-solid fa-book-open-reader"></i>
+            <span>Analytical Narrative</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-bold mt-1">The Data Story: Expectations vs. Evidence</h2>
+        </div>
+        <p class="text-xs text-slate-400 max-w-md">
+          How multi-country evidence challenges simple linear assumptions between wealth, lifestyle, and chronic disease.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Chapter 1 -->
+        <div class="glass-card glass-card-hover p-6 rounded-2xl border-t-2 border-t-cyan-400 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-1 text-[11px] font-mono font-bold rounded-md bg-cyan-500/15 text-cyan-300">CHAPTER 01</span>
+            <i class="fa-solid fa-globe text-cyan-400 text-lg"></i>
+          </div>
+          <h3 class="text-lg font-bold text-slate-100">The Big Picture &amp; Disparities</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Adult obesity increased across all six country–sex groups from 2000 to 2022, yet at dramatically different speeds. <strong class="text-cyan-300">Egyptian women</strong> recorded the steepest surge (<strong class="text-cyan-300">+20.94 pp</strong>, averaging 49.07%), followed by US men (+15.15 pp) and US women (+14.07 pp), while <strong class="text-cyan-300">Japanese women</strong> rose by just <strong class="text-cyan-300">+1.00 pp</strong>.
+          </p>
+        </div>
+
+        <!-- Chapter 2 -->
+        <div class="glass-card glass-card-hover p-6 rounded-2xl border-t-2 border-t-purple-400 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-1 text-[11px] font-mono font-bold rounded-md bg-purple-500/15 text-purple-300">CHAPTER 02</span>
+            <i class="fa-solid fa-heart-pulse text-purple-400 text-lg"></i>
+          </div>
+          <h3 class="text-lg font-bold text-slate-100">Lifestyle &amp; Health Impact</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Linking physical inactivity (<strong class="text-purple-300">33.52% avg</strong>) and diabetes prevalence (<strong class="text-purple-300">11.92% avg</strong>) reveals strong parallel upward pressures—most notably in Egypt and the USA—while highlighting higher inactivity among <strong class="text-purple-300">women (38%)</strong> vs. <strong class="text-purple-300">men (29%)</strong> and distinguishing co-movement from direct causation.
+          </p>
+        </div>
+
+        <!-- Chapter 3 -->
+        <div class="glass-card glass-card-hover p-6 rounded-2xl border-t-2 border-t-emerald-400 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-1 text-[11px] font-mono font-bold rounded-md bg-emerald-500/15 text-emerald-300">CHAPTER 03</span>
+            <i class="fa-solid fa-scale-unbalanced text-emerald-400 text-lg"></i>
+          </div>
+          <h3 class="text-lg font-bold text-slate-100">Socioeconomic Paradox</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            High GDP per capita and healthcare spending in the <strong class="text-emerald-300">United States</strong> did not prevent high obesity, whereas <strong class="text-emerald-300">Japan</strong> preserved low obesity (<strong class="text-emerald-300">3.93% avg</strong>) despite high wealth. Meanwhile, <strong class="text-emerald-300">Egypt</strong> saw rapid growth despite lower income—proving that daily environment and nutrition outweigh spending alone.
+          </p>
+        </div>
       </div>
     </section>
 
@@ -215,12 +274,12 @@
         <div>
           <div class="inline-flex items-center space-x-2 text-xs font-mono text-cyan-400 uppercase tracking-widest">
             <i class="fa-solid fa-list-check"></i>
-            <span>Project Pipeline & Deliverables</span>
+            <span>End-to-End Pipeline &amp; Deliverables</span>
           </div>
-          <h2 class="text-2xl sm:text-3xl font-bold mt-1">Interactive Workflow & Live Status</h2>
+          <h2 class="text-2xl sm:text-3xl font-bold mt-1">Interactive Workflow &amp; Completed Milestones</h2>
         </div>
         <p class="text-xs text-slate-400 max-w-md">
-          Click any workflow card below to inspect code snippets, dataset summaries, or project milestone specifications.
+          Click any stage card below to inspect Python ETL scripts, SQL Star Schema DDL, dataset specs, or BI dashboard architecture.
         </p>
       </div>
 
@@ -231,7 +290,7 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           
           <!-- Stage 1: Raw Data -->
-          <button onclick="switchWorkflowTab('raw-data')" id="tab-raw-data" class="workflow-tab-btn text-left p-4 rounded-xl border transition-all duration-300 border-emerald-500/50 bg-emerald-500/10 hover:border-emerald-400">
+          <button onclick="switchWorkflowTab('raw-data')" id="tab-raw-data" class="workflow-tab-btn text-left p-4 rounded-xl border transition-all duration-300 border-slate-800 bg-slate-900/40 hover:border-emerald-400">
             <div class="flex items-center justify-between mb-2">
               <span class="w-7 h-7 rounded-lg bg-emerald-500/20 text-emerald-400 font-mono text-xs font-bold flex items-center justify-center">01</span>
               <span class="px-2 py-0.5 text-[10px] font-bold uppercase rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/40">
@@ -239,11 +298,11 @@
               </span>
             </div>
             <h3 class="font-bold text-sm text-slate-100">1. Raw Data Collection</h3>
-            <p class="text-xs text-slate-400 mt-1 line-clamp-2">NCD-RisC Obesity, Diabetes, Physical Inactivity & World Bank Economic CSVs.</p>
+            <p class="text-xs text-slate-400 mt-1 line-clamp-2">NCD-RisC Obesity, Diabetes, Physical Inactivity &amp; World Bank Economic CSVs.</p>
           </button>
 
           <!-- Stage 2: Python Cleaning -->
-          <button onclick="switchWorkflowTab('python-cleaning')" id="tab-python-cleaning" class="workflow-tab-btn text-left p-4 rounded-xl border transition-all duration-300 border-emerald-500/50 bg-emerald-500/10 hover:border-emerald-400">
+          <button onclick="switchWorkflowTab('python-cleaning')" id="tab-python-cleaning" class="workflow-tab-btn text-left p-4 rounded-xl border transition-all duration-300 border-slate-800 bg-slate-900/40 hover:border-emerald-400">
             <div class="flex items-center justify-between mb-2">
               <span class="w-7 h-7 rounded-lg bg-emerald-500/20 text-emerald-400 font-mono text-xs font-bold flex items-center justify-center">02</span>
               <span class="px-2 py-0.5 text-[10px] font-bold uppercase rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/40">
@@ -251,31 +310,31 @@
               </span>
             </div>
             <h3 class="font-bold text-sm text-slate-100">2. Python Data Cleaning</h3>
-            <p class="text-xs text-slate-400 mt-1 line-clamp-2">Pandas & NumPy data wrangling, missing value imputations & merging.</p>
+            <p class="text-xs text-slate-400 mt-1 line-clamp-2">Pandas &amp; NumPy data wrangling, schema normalization &amp; custom visuals.</p>
           </button>
 
           <!-- Stage 3: SQL Database -->
-          <button onclick="switchWorkflowTab('sql-db')" id="tab-sql-db" class="workflow-tab-btn text-left p-4 rounded-xl border transition-all duration-300 border-cyan-500/50 bg-cyan-500/10 hover:border-cyan-400 ring-2 ring-cyan-500/30">
+          <button onclick="switchWorkflowTab('sql-db')" id="tab-sql-db" class="workflow-tab-btn text-left p-4 rounded-xl border transition-all duration-300 border-slate-800 bg-slate-900/40 hover:border-emerald-400">
             <div class="flex items-center justify-between mb-2">
-              <span class="w-7 h-7 rounded-lg bg-cyan-500/20 text-cyan-400 font-mono text-xs font-bold flex items-center justify-center">03</span>
-              <span class="px-2 py-0.5 text-[10px] font-bold uppercase rounded-full bg-cyan-500/20 text-cyan-400 border border-cyan-500/40">
+              <span class="w-7 h-7 rounded-lg bg-emerald-500/20 text-emerald-400 font-mono text-xs font-bold flex items-center justify-center">03</span>
+              <span class="px-2 py-0.5 text-[10px] font-bold uppercase rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/40">
                 <i class="fa-solid fa-check text-[8px] mr-1"></i>Completed
               </span>
             </div>
-            <h3 class="font-bold text-sm text-slate-100">3. SQL & Database Model</h3>
-            <p class="text-xs text-slate-400 mt-1 line-clamp-2">Relational Star Schema DDL/DML, analytical queries & views setup.</p>
+            <h3 class="font-bold text-sm text-slate-100">3. SQL &amp; Star Schema</h3>
+            <p class="text-xs text-slate-400 mt-1 line-clamp-2">Relational Star Schema DDL/DML, analytical queries &amp; views setup.</p>
           </button>
 
-          <!-- Stage 4: Dashboards -->
-          <button onclick="switchWorkflowTab('dashboards')" id="tab-dashboards" class="workflow-tab-btn text-left p-4 rounded-xl border transition-all duration-300 border-amber-500/30 bg-slate-900/50 hover:border-amber-400 opacity-85">
+          <!-- Stage 4: Dashboards (Completed & Active by default) -->
+          <button onclick="switchWorkflowTab('dashboards')" id="tab-dashboards" class="workflow-tab-btn text-left p-4 rounded-xl border transition-all duration-300 border-cyan-500/50 bg-cyan-500/10 hover:border-cyan-400 ring-2 ring-cyan-500/30">
             <div class="flex items-center justify-between mb-2">
-              <span class="w-7 h-7 rounded-lg bg-amber-500/20 text-amber-400 font-mono text-xs font-bold flex items-center justify-center">04</span>
-              <span class="px-2 py-0.5 text-[10px] font-bold uppercase rounded-full bg-amber-500/20 text-amber-400 border border-amber-500/40">
-                <i class="fa-solid fa-spinner animate-spin text-[8px] mr-1"></i>In Progress
+              <span class="w-7 h-7 rounded-lg bg-emerald-500/20 text-emerald-400 font-mono text-xs font-bold flex items-center justify-center">04</span>
+              <span class="px-2 py-0.5 text-[10px] font-bold uppercase rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/40">
+                <i class="fa-solid fa-check text-[8px] mr-1"></i>Completed
               </span>
             </div>
-            <h3 class="font-bold text-sm text-slate-200">4. Power BI & Tableau</h3>
-            <p class="text-xs text-slate-400 mt-1 line-clamp-2">Interactive dashboards, storytelling, and visual KPI modeling.</p>
+            <h3 class="font-bold text-sm text-slate-100">4. Power BI &amp; Tableau</h3>
+            <p class="text-xs text-slate-400 mt-1 line-clamp-2">5 interactive dashboards, DAX KPIs, Python visuals &amp; HTML Q&amp;A assistant.</p>
           </button>
 
         </div>
@@ -306,7 +365,7 @@
               </div>
               <div class="p-3 rounded-lg bg-slate-900 border border-slate-800">
                 <div class="font-mono font-bold text-slate-200">Diabetes Dataset – NCD-RisC.csv</div>
-                <div class="text-slate-400 mt-1">Adult diabetes prevalence (18+ yrs) and treatment proportion metrics (30+ yrs) with lower & upper uncertainty bounds.</div>
+                <div class="text-slate-400 mt-1">Adult diabetes prevalence (18+ yrs) and treatment proportion metrics (30+ yrs) with lower &amp; upper uncertainty bounds.</div>
               </div>
               <div class="p-3 rounded-lg bg-slate-900 border border-slate-800">
                 <div class="font-mono font-bold text-slate-200">Physical Inactivity.csv</div>
@@ -325,9 +384,9 @@
               <div>
                 <h4 class="font-bold text-emerald-400 flex items-center space-x-2">
                   <i class="fa-brands fa-python"></i>
-                  <span>Stage 2: Python Data Cleaning & Transformation Pipeline (Completed)</span>
+                  <span>Stage 2: Python Data Cleaning &amp; Transformation Pipeline (Completed)</span>
                 </h4>
-                <p class="text-xs text-slate-400">Data cleaning scripts executed using Pandas & NumPy to standardize schemas.</p>
+                <p class="text-xs text-slate-400">Executed by Eslam Houssny Mohamed using Pandas &amp; NumPy to standardize schemas.</p>
               </div>
               <a href="PYTHON_README.md" class="inline-flex items-center space-x-1.5 text-xs text-emerald-400 hover:underline">
                 <span>Open PYTHON_README.md</span>
@@ -353,15 +412,15 @@ country_names = {<span class="text-emerald-300">'EGY'</span>: <span class="text-
             </div>
           </div>
 
-          <!-- Content 3: SQL DB (Active by default) -->
-          <div id="content-sql-db" class="workflow-content space-y-4">
+          <!-- Content 3: SQL DB -->
+          <div id="content-sql-db" class="workflow-content hidden space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-800 pb-3">
               <div>
                 <h4 class="font-bold text-cyan-400 flex items-center space-x-2">
                   <i class="fa-solid fa-server"></i>
-                  <span>Stage 3: SQL Relational Database & Star Schema (Completed)</span>
+                  <span>Stage 3: SQL Relational Database &amp; Star Schema (Completed)</span>
                 </h4>
-                <p class="text-xs text-slate-400">Normalized relational tables and dimensional modeling executed in SQL Server.</p>
+                <p class="text-xs text-slate-400">Designed and implemented by Engy Samy Aboubakr &amp; Rahma Sayed Mahmoud in SQL Server.</p>
               </div>
               <a href="SQL_README.md" class="inline-flex items-center space-x-1.5 text-xs text-cyan-400 hover:underline">
                 <span>Open SQL_README.md</span>
@@ -394,29 +453,164 @@ country_names = {<span class="text-emerald-300">'EGY'</span>: <span class="text-
             </div>
           </div>
 
-          <!-- Content 4: Dashboards -->
-          <div id="content-dashboards" class="workflow-content hidden space-y-4">
+          <!-- Content 4: Dashboards (Active by default) -->
+          <div id="content-dashboards" class="workflow-content space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-800 pb-3">
               <div>
-                <h4 class="font-bold text-amber-400 flex items-center space-x-2">
+                <h4 class="font-bold text-emerald-400 flex items-center space-x-2">
                   <i class="fa-solid fa-chart-pie"></i>
-                  <span>Stage 4: Power BI & Tableau Visual Dashboards (In Progress)</span>
+                  <span>Stage 4: Multi-Tool BI Dashboards — Tableau &amp; Power BI (Completed)</span>
                 </h4>
-                <p class="text-xs text-slate-400">Upcoming interactive reports for executive storytelling and comparative exploration.</p>
+                <p class="text-xs text-slate-400">5 production dashboards combining Tableau exploration (Rahma &amp; Fayza) and Power BI executive analytics (Mohamed Emad).</p>
               </div>
-              <a href="DASHBOARD_README.md" class="inline-flex items-center space-x-1.5 text-xs text-amber-400 hover:underline">
+              <a href="DASHBOARD_README.md" class="inline-flex items-center space-x-1.5 text-xs text-emerald-400 hover:underline">
                 <span>Open DASHBOARD_README.md</span>
                 <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
               </a>
             </div>
 
-            <div class="p-4 rounded-lg bg-slate-900 border border-slate-800 text-xs text-slate-300">
-              Visual dashboards feature multi-country trend comparisons, correlation matrix heatmaps between GDP, physical inactivity, diabetes, and obesity prevalence.
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+              <div class="p-3.5 rounded-lg bg-slate-900 border border-slate-800">
+                <div class="font-bold text-blue-400 flex items-center space-x-2">
+                  <i class="fa-solid fa-chart-line"></i>
+                  <span>Tableau Dashboards (Pages 1–2)</span>
+                </div>
+                <p class="text-slate-400 mt-1">Built by <strong>Rahma Sayed Mahmoud</strong> &amp; <strong>Fayza Mohey El-Dein</strong> — covering geographic obesity baselines, severity classes, and economic correlations.</p>
+              </div>
+              <div class="p-3.5 rounded-lg bg-slate-900 border border-slate-800">
+                <div class="font-bold text-amber-400 flex items-center space-x-2">
+                  <i class="fa-solid fa-chart-column"></i>
+                  <span>Power BI Dashboards (Pages 3–5)</span>
+                </div>
+                <p class="text-slate-400 mt-1">Built by <strong>Mohamed Emad Hamdy</strong> — featuring custom DAX KPIs, 2030 forecasting, Python anthropometric visuals, and an embedded Arabic HTML/CSS Q&amp;A assistant.</p>
+              </div>
             </div>
           </div>
 
         </div>
 
+      </div>
+    </section>
+
+    <!-- DASHBOARDS GALLERY SHOWCASE (TABLEAU & POWER BI) -->
+    <section id="dashboards" class="space-y-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-800 pb-4">
+        <div>
+          <div class="inline-flex items-center space-x-2 text-xs font-mono text-cyan-400 uppercase tracking-widest">
+            <i class="fa-solid fa-desktop"></i>
+            <span>Final Deliverables Showcase</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-bold mt-1">Interactive Dashboards Gallery (5 Pages)</h2>
+        </div>
+        <a href="DASHBOARD_README.md" class="inline-flex items-center space-x-2 px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-cyan-500/10 text-cyan-400 border border-cyan-500/30 hover:bg-cyan-500/20 transition-all">
+          <span>Full Dashboard Documentation</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <!-- Tableau Sub-section -->
+      <div class="space-y-4">
+        <div class="flex items-center space-x-2 text-sm font-bold text-blue-400">
+          <i class="fa-solid fa-layer-group"></i>
+          <span>Part I — Tableau Dashboards (Built by Rahma Sayed Mahmoud &amp; Fayza Mohey El-Dein)</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <!-- Dashboard 1 -->
+          <div class="glass-card glass-card-hover rounded-2xl overflow-hidden flex flex-col">
+            <div class="bg-slate-900 border-b border-slate-800 overflow-hidden">
+              <img src="DASHBOARD/1.png" alt="Economic Factors & Obesity Patterns" class="w-full h-60 object-cover object-top hover:scale-105 transition-transform duration-500">
+            </div>
+            <div class="p-5 space-y-2 flex-1">
+              <div class="flex items-center justify-between">
+                <span class="text-[11px] font-mono text-blue-400 font-bold">TABLEAU • PAGE 01</span>
+                <span class="text-[10px] px-2 py-0.5 rounded bg-blue-500/15 text-blue-300">Economic Paradox</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-100">Economic Factors &amp; Obesity Patterns</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">
+                Contrasts GDP per capita (PPP) and healthcare expenditure against obesity rates, demonstrating that higher national wealth and spending in the USA do not prevent obesity, whereas Japan maintains low rates despite economic prosperity.
+              </p>
+            </div>
+          </div>
+
+          <!-- Dashboard 2 -->
+          <div class="glass-card glass-card-hover rounded-2xl overflow-hidden flex flex-col">
+            <div class="bg-slate-900 border-b border-slate-800 overflow-hidden">
+              <img src="DASHBOARD/2.png" alt="Obesity Overview (Tableau)" class="w-full h-60 object-cover object-top hover:scale-105 transition-transform duration-500">
+            </div>
+            <div class="p-5 space-y-2 flex-1">
+              <div class="flex items-center justify-between">
+                <span class="text-[11px] font-mono text-blue-400 font-bold">TABLEAU • PAGE 02</span>
+                <span class="text-[10px] px-2 py-0.5 rounded bg-blue-500/15 text-blue-300">Comparative Baseline</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-100">Obesity Overview &amp; Severity Breakdown</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">
+                Establishes geographic and gender baselines (2000–2022): Egypt leads overall average prevalence at <strong class="text-cyan-300">37.70%</strong> (with Egyptian women averaging <strong class="text-cyan-300">49.07%</strong>), followed by the USA (<strong class="text-cyan-300">36.43%</strong>) and Japan (<strong class="text-cyan-300">3.93%</strong>).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Power BI Sub-section -->
+      <div class="space-y-4 pt-4">
+        <div class="flex items-center space-x-2 text-sm font-bold text-amber-400">
+          <i class="fa-solid fa-chart-column"></i>
+          <span>Part II — Power BI Dashboards (Built by Mohamed Emad Hamdy)</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <!-- Dashboard 3 -->
+          <div class="glass-card glass-card-hover rounded-2xl overflow-hidden flex flex-col">
+            <div class="bg-slate-900 border-b border-slate-800 overflow-hidden">
+              <img src="DASHBOARD/3.png" alt="Socioeconomic Drivers & Deep Dive" class="w-full h-48 object-cover object-top hover:scale-105 transition-transform duration-500">
+            </div>
+            <div class="p-5 space-y-2 flex-1">
+              <div class="flex items-center justify-between">
+                <span class="text-[11px] font-mono text-amber-400 font-bold">POWER BI • PAGE 03</span>
+                <span class="text-[10px] px-2 py-0.5 rounded bg-amber-500/15 text-amber-300">HTML Q&amp;A + DAX</span>
+              </div>
+              <h3 class="text-base font-bold text-slate-100">Socioeconomic Drivers &amp; Deep Dive</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">
+                Evaluates diabetes treatment coverage (<strong class="text-amber-300">52.65%</strong>), treatment gap (<strong class="text-amber-300">47.35%</strong>), and health spending per coverage point (<strong class="text-amber-300">$76.32</strong>), integrated with an interactive Arabic HTML/CSS Q&amp;A data assistant.
+              </p>
+            </div>
+          </div>
+
+          <!-- Dashboard 4 -->
+          <div class="glass-card glass-card-hover rounded-2xl overflow-hidden flex flex-col">
+            <div class="bg-slate-900 border-b border-slate-800 overflow-hidden">
+              <img src="DASHBOARD/4.png" alt="Obesity Overview & Forecasting" class="w-full h-48 object-cover object-top hover:scale-105 transition-transform duration-500">
+            </div>
+            <div class="p-5 space-y-2 flex-1">
+              <div class="flex items-center justify-between">
+                <span class="text-[11px] font-mono text-amber-400 font-bold">POWER BI • PAGE 04</span>
+                <span class="text-[10px] px-2 py-0.5 rounded bg-amber-500/15 text-amber-300">2030 Forecast + Python</span>
+              </div>
+              <h3 class="text-base font-bold text-slate-100">Obesity Overview &amp; Forecasting</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">
+                Tracks historical growth (<strong class="text-amber-300">26.02%</strong> avg, +36.81% growth), gender gaps, severity classes, and statistical projections through <strong class="text-amber-300">2030</strong> with 95% uncertainty intervals and custom Python anthropometric visuals.
+              </p>
+            </div>
+          </div>
+
+          <!-- Dashboard 5 -->
+          <div class="glass-card glass-card-hover rounded-2xl overflow-hidden flex flex-col">
+            <div class="bg-slate-900 border-b border-slate-800 overflow-hidden">
+              <img src="DASHBOARD/5.png" alt="Lifestyle & Health Impact" class="w-full h-48 object-cover object-top hover:scale-105 transition-transform duration-500">
+            </div>
+            <div class="p-5 space-y-2 flex-1">
+              <div class="flex items-center justify-between">
+                <span class="text-[11px] font-mono text-amber-400 font-bold">POWER BI • PAGE 05</span>
+                <span class="text-[10px] px-2 py-0.5 rounded bg-amber-500/15 text-amber-300">Behavioral + Clinical</span>
+              </div>
+              <h3 class="text-base font-bold text-slate-100">Lifestyle &amp; Health Impact</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">
+                Links <strong class="text-amber-300">Physical Inactivity (33.52%)</strong> and <strong class="text-amber-300">Diabetes Prevalence (11.92%)</strong> across countries and genders, highlighting higher inactivity among women (38%) vs. men (29%).
+              </p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -479,24 +673,24 @@ country_names = {<span class="text-emerald-300">'EGY'</span>: <span class="text-
       <div class="glass-card glass-card-hover p-6 rounded-2xl space-y-4">
         <div class="flex items-center space-x-3 text-cyan-400">
           <i class="fa-solid fa-bullseye text-xl"></i>
-          <h3 class="text-xl font-bold text-slate-100">Project Objectives</h3>
+          <h3 class="text-xl font-bold text-slate-100">Project Objectives &amp; Recommendations</h3>
         </div>
         <ul class="space-y-3 text-sm text-slate-300">
           <li class="flex items-start space-x-2.5">
             <i class="fa-solid fa-angle-right text-cyan-400 mt-1"></i>
-            <span><strong>Multi-National Trend Analysis:</strong> Track and contrast adult obesity trajectory in Egypt, Japan, and USA from 2000 to 2022.</span>
+            <span><strong>Target High-Growth Segments:</strong> Prioritize prevention where increases are steepest—led by Egyptian women (+20.94 pp) and US adults.</span>
           </li>
           <li class="flex items-start space-x-2.5">
             <i class="fa-solid fa-angle-right text-cyan-400 mt-1"></i>
-            <span><strong>Socioeconomic Correlations:</strong> Evaluate relationship between GDP per capita (PPP) and health expenditure with BMI patterns.</span>
+            <span><strong>Joint Surveillance:</strong> Monitor obesity and diabetes trends together while avoiding simplistic single-cause assumptions.</span>
           </li>
           <li class="flex items-start space-x-2.5">
             <i class="fa-solid fa-angle-right text-cyan-400 mt-1"></i>
-            <span><strong>Double Burden Evaluation:</strong> Analyze simultaneous coexistence of underweight rates and severe obesity in developing profiles.</span>
+            <span><strong>Gender-Sensitive Strategies:</strong> Tailor prevention and physical activity interventions to local demographic and gender gaps.</span>
           </li>
           <li class="flex items-start space-x-2.5">
             <i class="fa-solid fa-angle-right text-cyan-400 mt-1"></i>
-            <span><strong>Data Storytelling:</strong> Deliver interactive Power BI & Tableau dashboards for clear stakeholder communication.</span>
+            <span><strong>Outcome-Based Spending:</strong> Evaluate healthcare expenditure against real population health outcomes over time.</span>
           </li>
         </ul>
       </div>
@@ -505,24 +699,24 @@ country_names = {<span class="text-emerald-300">'EGY'</span>: <span class="text-
       <div class="glass-card glass-card-hover p-6 rounded-2xl space-y-4">
         <div class="flex items-center space-x-3 text-teal-400">
           <i class="fa-solid fa-sliders text-xl"></i>
-          <h3 class="text-xl font-bold text-slate-100">Core Health & Economic Indicators</h3>
+          <h3 class="text-xl font-bold text-slate-100">Core Health &amp; Economic Indicators</h3>
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
           <div class="p-3 rounded-xl bg-slate-900/80 border border-slate-800">
             <div class="font-bold text-cyan-300">Adult Obesity Prevalence</div>
-            <div class="text-slate-400 mt-1">BMI ≥ 30 kg/m² with 95% uncertainty intervals (Lower & Upper limits).</div>
+            <div class="text-slate-400 mt-1">BMI ≥ 30 kg/m² across severity classes with 95% uncertainty intervals.</div>
           </div>
           <div class="p-3 rounded-xl bg-slate-900/80 border border-slate-800">
             <div class="font-bold text-teal-300">GDP Per Capita (PPP)</div>
             <div class="text-slate-400 mt-1">Purchasing Power Parity economic metrics tracking national affluence.</div>
           </div>
           <div class="p-3 rounded-xl bg-slate-900/80 border border-slate-800">
-            <div class="font-bold text-purple-300">Diabetes Prevalence (18+)</div>
-            <div class="text-slate-400 mt-1">Infection rates and treatment proportions among adults (30+ yrs).</div>
+            <div class="font-bold text-purple-300">Diabetes Prevalence &amp; Coverage</div>
+            <div class="text-slate-400 mt-1">Adult prevalence (18+) and treatment coverage/gap metrics (30+ yrs).</div>
           </div>
           <div class="p-3 rounded-xl bg-slate-900/80 border border-slate-800">
-            <div class="font-bold text-emerald-300">Physical Inactivity & Health Spending</div>
-            <div class="text-slate-400 mt-1">Lifestyle metrics combined with per-capita healthcare expenditure.</div>
+            <div class="font-bold text-emerald-300">Physical Inactivity &amp; Health Spending</div>
+            <div class="text-slate-400 mt-1">Behavioral inactivity rates combined with per-capita healthcare expenditure.</div>
           </div>
         </div>
       </div>
@@ -532,7 +726,7 @@ country_names = {<span class="text-emerald-300">'EGY'</span>: <span class="text-
     <!-- TECH STACK & TOOLS GRID -->
     <section id="tech" class="space-y-6">
       <div class="text-center max-w-2xl mx-auto">
-        <h2 class="text-2xl sm:text-3xl font-bold">Tools & Tech Stack</h2>
+        <h2 class="text-2xl sm:text-3xl font-bold">Tools &amp; Tech Stack</h2>
         <p class="text-xs text-slate-400 mt-1">
           Modern analytics ecosystem utilized across data extraction, ETL, relational modeling, and visual storytelling.
         </p>
@@ -544,35 +738,35 @@ country_names = {<span class="text-emerald-300">'EGY'</span>: <span class="text-
         <div class="glass-card glass-card-hover p-4 rounded-xl text-center space-y-2 border border-slate-800">
           <i class="fa-brands fa-python text-3xl text-yellow-400"></i>
           <div class="font-bold text-xs text-slate-200">Python</div>
-          <div class="text-[10px] text-slate-400">Data Preprocessing</div>
+          <div class="text-[10px] text-slate-400">ETL &amp; Custom Visuals</div>
         </div>
 
         <!-- SQL Server -->
         <div class="glass-card glass-card-hover p-4 rounded-xl text-center space-y-2 border border-slate-800">
           <i class="fa-solid fa-database text-3xl text-red-400"></i>
           <div class="font-bold text-xs text-slate-200">SQL Server</div>
-          <div class="text-[10px] text-slate-400">Relational Modeling</div>
+          <div class="text-[10px] text-slate-400">Star Schema DW</div>
         </div>
 
-        <!-- Pandas -->
+        <!-- Pandas & NumPy -->
         <div class="glass-card glass-card-hover p-4 rounded-xl text-center space-y-2 border border-slate-800">
           <i class="fa-solid fa-table text-3xl text-indigo-400"></i>
-          <div class="font-bold text-xs text-slate-200">Pandas</div>
+          <div class="font-bold text-xs text-slate-200">Pandas &amp; NumPy</div>
           <div class="text-[10px] text-slate-400">Data Transformation</div>
         </div>
 
-        <!-- NumPy -->
+        <!-- DAX & HTML/CSS -->
         <div class="glass-card glass-card-hover p-4 rounded-xl text-center space-y-2 border border-slate-800">
-          <i class="fa-solid fa-square-root-variable text-3xl text-cyan-400"></i>
-          <div class="font-bold text-xs text-slate-200">NumPy</div>
-          <div class="text-[10px] text-slate-400">Numerical Computations</div>
+          <i class="fa-solid fa-code text-3xl text-cyan-400"></i>
+          <div class="font-bold text-xs text-slate-200">DAX &amp; HTML/CSS</div>
+          <div class="text-[10px] text-slate-400">KPIs &amp; Q&amp;A Card</div>
         </div>
 
         <!-- Power BI -->
         <div class="glass-card glass-card-hover p-4 rounded-xl text-center space-y-2 border border-slate-800">
           <i class="fa-solid fa-chart-column text-3xl text-amber-400"></i>
           <div class="font-bold text-xs text-slate-200">Power BI</div>
-          <div class="text-[10px] text-slate-400">Interactive Reports</div>
+          <div class="text-[10px] text-slate-400">Executive Dashboards</div>
         </div>
 
         <!-- Tableau -->
@@ -591,7 +785,7 @@ country_names = {<span class="text-emerald-300">'EGY'</span>: <span class="text-
         <div>
           <div class="inline-flex items-center space-x-2 text-xs font-mono text-cyan-400 uppercase tracking-widest">
             <i class="fa-solid fa-users"></i>
-            <span>DEPI Track Project Team</span>
+            <span>DEPI Track Project Team &amp; Responsibilities</span>
           </div>
           <h2 class="text-2xl sm:text-3xl font-bold mt-1">Project Team Members</h2>
         </div>
@@ -602,78 +796,78 @@ country_names = {<span class="text-emerald-300">'EGY'</span>: <span class="text-
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
         
-        <!-- Team Member 1: Mohamed Emad -->
-        <div class="glass-card glass-card-hover p-5 rounded-2xl flex items-center space-x-4 border border-cyan-500/30">
-          <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-cyan-500 to-blue-600 flex items-center justify-center font-bold text-slate-950 text-lg shadow-lg shadow-cyan-500/20">
+        <!-- Team Member 1: Mohamed Emad Hamdy -->
+        <div class="glass-card glass-card-hover p-5 rounded-2xl flex items-center space-x-4 border border-cyan-500/40">
+          <div class="w-12 h-12 shrink-0 rounded-xl bg-gradient-to-tr from-cyan-500 to-blue-600 flex items-center justify-center font-bold text-slate-950 text-lg shadow-lg shadow-cyan-500/20">
             ME
           </div>
           <div>
-            <div class="font-bold text-slate-100 flex items-center space-x-2">
+            <div class="font-bold text-slate-100 flex flex-wrap items-center gap-1.5">
               <span>Mohamed Emad Hamdy</span>
-              <span class="px-1.5 py-0.5 text-[9px] font-mono rounded bg-cyan-500/20 text-cyan-300 border border-cyan-500/40">Leader</span>
+              <span class="px-1.5 py-0.5 text-[9px] font-mono rounded bg-cyan-500/20 text-cyan-300 border border-cyan-500/40">Team Leader</span>
             </div>
-            <div class="text-xs text-cyan-400 font-mono mt-0.5">Team 1 Leader & Data Analyst</div>
-            <div class="text-[11px] text-slate-400 mt-1">SQL Server, Python ETL & Architecture</div>
+            <div class="text-xs text-amber-400 font-mono mt-0.5">Power BI &amp; Solution Architecture</div>
+            <div class="text-[11px] text-slate-400 mt-1">Power BI Dashboards, DAX KPIs, Python Visuals &amp; HTML Q&amp;A</div>
           </div>
         </div>
 
-        <!-- Team Member 2 -->
-        <div class="glass-card glass-card-hover p-5 rounded-2xl flex items-center space-x-4">
-          <div class="w-12 h-12 rounded-xl bg-slate-800 flex items-center justify-center font-bold text-cyan-400 text-lg">
-            FM
-          </div>
-          <div>
-            <div class="font-bold text-slate-100">Fayza Mohey El-Dein</div>
-            <div class="text-xs text-slate-400 font-mono mt-0.5">Team Member</div>
-            <div class="text-[11px] text-slate-400 mt-1">Data Cleaning & Analysis</div>
-          </div>
-        </div>
-
-        <!-- Team Member 3 -->
-        <div class="glass-card glass-card-hover p-5 rounded-2xl flex items-center space-x-4">
-          <div class="w-12 h-12 rounded-xl bg-slate-800 flex items-center justify-center font-bold text-cyan-400 text-lg">
-            RS
-          </div>
-          <div>
-            <div class="font-bold text-slate-100">Rahma Sayed Mahmoud</div>
-            <div class="text-xs text-slate-400 font-mono mt-0.5">Team Member</div>
-            <div class="text-[11px] text-slate-400 mt-1">Data Modeling & Metrics</div>
-          </div>
-        </div>
-
-        <!-- Team Member 4 -->
-        <div class="glass-card glass-card-hover p-5 rounded-2xl flex items-center space-x-4">
-          <div class="w-12 h-12 rounded-xl bg-slate-800 flex items-center justify-center font-bold text-cyan-400 text-lg">
-            ES
-          </div>
-          <div>
-            <div class="font-bold text-slate-100">Engy Samy Aboubakr</div>
-            <div class="text-xs text-slate-400 font-mono mt-0.5">Team Member</div>
-            <div class="text-[11px] text-slate-400 mt-1">Statistical Analysis & Reporting</div>
-          </div>
-        </div>
-
-        <!-- Team Member 5 -->
-        <div class="glass-card glass-card-hover p-5 rounded-2xl flex items-center space-x-4">
-          <div class="w-12 h-12 rounded-xl bg-slate-800 flex items-center justify-center font-bold text-cyan-400 text-lg">
+        <!-- Team Member 2: Eslam Houssny Mohamed -->
+        <div class="glass-card glass-card-hover p-5 rounded-2xl flex items-center space-x-4 border border-yellow-500/20">
+          <div class="w-12 h-12 shrink-0 rounded-xl bg-slate-800 flex items-center justify-center font-bold text-yellow-400 text-lg">
             EH
           </div>
           <div>
             <div class="font-bold text-slate-100">Eslam Houssny Mohamed</div>
-            <div class="text-xs text-slate-400 font-mono mt-0.5">Team Member</div>
-            <div class="text-[11px] text-slate-400 mt-1">SQL Queries & Database Setup</div>
+            <div class="text-xs text-yellow-400 font-mono mt-0.5">Python Data Engineering</div>
+            <div class="text-[11px] text-slate-400 mt-1">Python ETL Pipeline, Pandas Cleaning &amp; Data Preprocessing</div>
           </div>
         </div>
 
-        <!-- Team Member 6 -->
+        <!-- Team Member 3: Engy Samy Aboubakr -->
+        <div class="glass-card glass-card-hover p-5 rounded-2xl flex items-center space-x-4 border border-red-500/20">
+          <div class="w-12 h-12 shrink-0 rounded-xl bg-slate-800 flex items-center justify-center font-bold text-red-400 text-lg">
+            ES
+          </div>
+          <div>
+            <div class="font-bold text-slate-100">Engy Samy Aboubakr</div>
+            <div class="text-xs text-red-400 font-mono mt-0.5">SQL Database &amp; Data Modeling</div>
+            <div class="text-[11px] text-slate-400 mt-1">SQL Server Star Schema Design, DDL/DML &amp; Analytical Queries</div>
+          </div>
+        </div>
+
+        <!-- Team Member 4: Rahma Sayed Mahmoud -->
+        <div class="glass-card glass-card-hover p-5 rounded-2xl flex items-center space-x-4 border border-blue-500/20">
+          <div class="w-12 h-12 shrink-0 rounded-xl bg-slate-800 flex items-center justify-center font-bold text-blue-400 text-lg">
+            RS
+          </div>
+          <div>
+            <div class="font-bold text-slate-100">Rahma Sayed Mahmoud</div>
+            <div class="text-xs text-blue-400 font-mono mt-0.5">SQL Modeling &amp; Tableau BI</div>
+            <div class="text-[11px] text-slate-400 mt-1">SQL Server Database Architecture &amp; Tableau Visual Storytelling</div>
+          </div>
+        </div>
+
+        <!-- Team Member 5: Fayza Mohey El-Dein Mohamed -->
+        <div class="glass-card glass-card-hover p-5 rounded-2xl flex items-center space-x-4 border border-blue-500/20">
+          <div class="w-12 h-12 shrink-0 rounded-xl bg-slate-800 flex items-center justify-center font-bold text-blue-400 text-lg">
+            FM
+          </div>
+          <div>
+            <div class="font-bold text-slate-100">Fayza Mohey El-Dein Mohamed</div>
+            <div class="text-xs text-blue-400 font-mono mt-0.5">Tableau Dashboards &amp; Visuals</div>
+            <div class="text-[11px] text-slate-400 mt-1">Tableau Exploratory Dashboards &amp; Comparative Country Insights</div>
+          </div>
+        </div>
+
+        <!-- Team Member 6: Zeinab Adel Mohamed -->
         <div class="glass-card glass-card-hover p-5 rounded-2xl flex items-center space-x-4">
-          <div class="w-12 h-12 rounded-xl bg-slate-800 flex items-center justify-center font-bold text-cyan-400 text-lg">
+          <div class="w-12 h-12 shrink-0 rounded-xl bg-slate-800 flex items-center justify-center font-bold text-teal-400 text-lg">
             ZA
           </div>
           <div>
             <div class="font-bold text-slate-100">Zeinab Adel Mohamed</div>
-            <div class="text-xs text-slate-400 font-mono mt-0.5">Team Member</div>
-            <div class="text-[11px] text-slate-400 mt-1">Visualization & Dashboard Design</div>
+            <div class="text-xs text-teal-400 font-mono mt-0.5">Data Analysis &amp; Presentation</div>
+            <div class="text-[11px] text-slate-400 mt-1">Research Synthesis, Insights Documentation &amp; Presentation</div>
           </div>
         </div>
 
@@ -684,8 +878,8 @@ country_names = {<span class="text-emerald-300">'EGY'</span>: <span class="text-
 
   <!-- Footer -->
   <footer class="mt-20 border-t border-slate-800/80 glass-card py-8 text-center text-xs text-slate-400 space-y-2">
-    <div>Obesity Data Analysis Project • Digital Egypt Pioneers Initiative (DEPI) • Professional Data Analytics Track</div>
-    <div class="text-cyan-400/80 font-mono">Team 1 (Group CLS GIZ5_DAT3_G1) • Egypt, Japan & USA Comparative Study</div>
+    <div>Obesity: Lifestyle, Economy &amp; Diabetes • Digital Egypt Pioneers Initiative (DEPI) • Professional Data Analytics Track</div>
+    <div class="text-cyan-400/80 font-mono">Team 1 (Group CLS GIZ5_DAT3_G1) • Egypt, Japan &amp; USA Comparative Study (2000–2022)</div>
   </footer>
 
   <!-- JavaScript for Interactive Tabs and Chart.js -->
