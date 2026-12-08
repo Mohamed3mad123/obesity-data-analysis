@@ -35,16 +35,7 @@ A comprehensive data analytics and business intelligence project exploring the p
 
 ### 2. Power BI Dashboards
 
-#### 3️⃣ Lifestyle & Health Impact
-![Lifestyle & Health Impact](DASHBOARD/5.png)
-- **Focus:** Evaluates the behavioral and clinical dimensions of obesity by linking **Physical Inactivity (33.52% avg)** and **Diabetes Prevalence (11.92% avg)** across countries and genders.
-- **Key Insights:**
-  - Obesity and diabetes trajectories move upward together most sharply in **Egypt** and the **United States**.
-  - Physical inactivity is notably higher among **women (38%)** compared to **men (29%)**, reinforcing the need for gender-sensitive public health interventions.
-
----
-
-#### 4️⃣ Socioeconomic Drivers & Deep Dive
+#### 3️⃣ Socioeconomic Drivers & Deep Dive
 ![Socioeconomic Drivers & Deep Dive](DASHBOARD/3.png)
 - **Focus:** Investigates whether economic growth and healthcare spending translate into better obesity and diabetes management outcomes, supported by an interactive Arabic Q&A data assistant.
 - **Key Insights:**
@@ -53,12 +44,21 @@ A comprehensive data analytics and business intelligence project exploring the p
 
 ---
 
-#### 5️⃣ Obesity Overview & Forecasting (2010–2030)
+#### 4️⃣ Obesity Overview & Forecasting (2010–2030)
 ![Obesity Overview & Forecasting](DASHBOARD/4.png)
 - **Focus:** Tracks historical obesity growth (**26.02%** overall average), severity class breakdown, gender gaps, and statistical projections through **2030** with 95% uncertainty intervals, paired with custom Python posture/walk indicators.
 - **Key Insights:**
   - A persistent gender gap exists across the timeline, with female obesity rates consistently outpacing male rates overall.
   - Forecasting models project continued upward pressure unless targeted, demographic-specific preventive policies are implemented.
+
+---
+
+#### 5️⃣ Lifestyle & Health Impact
+![Lifestyle & Health Impact](DASHBOARD/5.png)
+- **Focus:** Evaluates the behavioral and clinical dimensions of obesity by linking **Physical Inactivity (33.52% avg)** and **Diabetes Prevalence (11.92% avg)** across countries and genders.
+- **Key Insights:**
+  - Obesity and diabetes trajectories move upward together most sharply in **Egypt** and the **United States**.
+  - Physical inactivity is notably higher among **women (38%)** compared to **men (29%)**, reinforcing the need for gender-sensitive public health interventions.
 
 ---
 
