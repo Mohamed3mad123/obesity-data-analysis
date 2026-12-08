@@ -122,8 +122,8 @@ Developed as part of the **DEPI Professional Data Analytics Track**.
 - **2. Python Cleaning (Completed ✅):** 
   - Data has been preprocessed and cleaned. Review the full details and scripts via [Python Documentation (PYTHON_README.md)](PYTHON_README.md).
 
-- **3. SQL & Database (In Progress ⏳):** 
+- **3. SQL & Database (Completed ✅):** 
   - Building database schemas, DDL/DML scripts, and relational queries. Check out [SQL Documentation (SQL_README.md)](SQL_README.md).
 
-- **4. Dashboards - Power BI & Tableau (Pending ⏳):** 
-  - Interactive reports and data storytelling dashboards. Follow updates via [Dashboards Documentation (DASHBOARD_README.md)](DASHBOARD_README.md).
+- **4. Dashboards - Power BI & Tableau (Completed ✅):** 
+  - Interactive reports and data storytelling dashboards. Follow updates via [Dashboards Documentation (DASHBOARD_README.md)](dashbords.md).
