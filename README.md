@@ -27,7 +27,7 @@
   </a> 
   &nbsp;<b>➔</b>&nbsp;
   <a href="dashbords.md">
-    <img src="https://img.shields.io/badge/4._Dashboards-Pending-7F8C8D?style=for-the-badge&logo=powerbi&logoColor=white" alt="Dashboards">
+    <img src="https://img.shields.io/badge/4._Dashboards-Done-27AE60?style=for-the-badge&logo=powerbi&logoColor=white" alt="Dashboards">
   </a>
 </p>
 <p align="center">
