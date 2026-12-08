@@ -26,7 +26,7 @@
     <img src="https://img.shields.io/badge/3._SQL-Done-27AE60?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL Database">
   </a> 
   &nbsp;<b>➔</b>&nbsp;
-  <a href="DASHBOARDS.md">
+  <a href="dashbords.md">
     <img src="https://img.shields.io/badge/4._Dashboards-Pending-7F8C8D?style=for-the-badge&logo=powerbi&logoColor=white" alt="Dashboards">
   </a>
 </p>
