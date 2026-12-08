@@ -12,12 +12,6 @@ An end-to-end data analytics and business intelligence capstone project analyzin
 
 ---
 
-## 🛠️ Technical Stack
-- **Data Warehouse & Modeling:** Star Schema (`DimCountry`, `DimYear`, `DimSex`, and normalized `Fact` tables).
-- **Tableau (`1.png` – `2.png`):** Initial comparative baseline and economic relationship views[cite: 5, 6].
-- **Power BI (`3.png` – `5.png`):** Final multi-page interactive analytics views powered by **DAX**, **Python** custom visuals, and **HTML/CSS** interactive Q&A cards[cite: 7, 8, 9, 10].
-
----
 
 ## 📊 Dashboards Overview (Final Stage)
 
