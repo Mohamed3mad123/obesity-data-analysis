@@ -133,27 +133,27 @@
         <a href="#analytics" class="hover:text-cyan-400 transition-colors">Trends</a>
       </nav>
 
-      <!-- GitHub Action Buttons -->
+      <!-- Verified GitHub Action Buttons -->
       <div class="flex items-center space-x-2">
-        <a href="https://github.com/Mohamed3mad123/obesity-data-analysis/tree/main" target="_blank" rel="noopener noreferrer"
+        <a href="https://github.com/Mohamed3mad123/obesity-data-analysis/blob/main/README.md" target="_blank" rel="noopener noreferrer"
            class="hidden xl:inline-flex items-center space-x-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg bg-slate-800/90 text-slate-200 border border-slate-700 hover:border-cyan-400 transition-all">
           <i class="fa-brands fa-github"></i>
-          <span>Repo</span>
+          <span>README</span>
         </a>
-        <a href="https://github.com/Mohamed3mad123/obesity-data-analysis/tree/main/SQL" target="_blank" rel="noopener noreferrer"
+        <a href="https://github.com/Mohamed3mad123/obesity-data-analysis/blob/main/SQL_README.md" target="_blank" rel="noopener noreferrer"
            class="hidden sm:inline-flex items-center space-x-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg bg-red-500/10 text-red-300 border border-red-500/30 hover:bg-red-500/20 hover:border-red-400 transition-all">
           <i class="fa-solid fa-database"></i>
-          <span>SQL</span>
+          <span>SQL Docs</span>
         </a>
-        <a href="https://github.com/Mohamed3mad123/obesity-data-analysis/tree/main/Python" target="_blank" rel="noopener noreferrer"
+        <a href="https://github.com/Mohamed3mad123/obesity-data-analysis/blob/main/PYTHON_README.md" target="_blank" rel="noopener noreferrer"
            class="hidden sm:inline-flex items-center space-x-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg bg-yellow-500/10 text-yellow-300 border border-yellow-500/30 hover:bg-yellow-500/20 hover:border-yellow-400 transition-all">
           <i class="fa-brands fa-python"></i>
-          <span>Python</span>
+          <span>Python Docs</span>
         </a>
-        <a href="https://github.com/Mohamed3mad123/obesity-data-analysis/tree/main/Raw%20Data" target="_blank" rel="noopener noreferrer"
+        <a href="https://github.com/Mohamed3mad123/obesity-data-analysis/tree/main/Row%20Data" target="_blank" rel="noopener noreferrer"
            class="inline-flex items-center space-x-1.5 px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-gradient-to-r from-cyan-500 to-blue-600 text-slate-950 font-bold hover:brightness-110 shadow-lg shadow-cyan-500/20 transition-all">
           <i class="fa-solid fa-folder-open"></i>
-          <span>Raw Data</span>
+          <span>Row Data</span>
         </a>
       </div>
     </div>
@@ -395,7 +395,7 @@
         <!-- Responsive Step Buttons Grid -->
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           
-          <!-- Stage 1: Raw Data -->
+          <!-- Stage 1: Row Data -->
           <button onclick="switchWorkflowTab('raw-data')" id="tab-raw-data" class="workflow-tab-btn text-left p-4 rounded-xl border transition-all duration-300 border-slate-800 bg-slate-900/40 hover:border-emerald-400">
             <div class="flex items-center justify-between mb-2">
               <span class="w-7 h-7 rounded-lg bg-emerald-500/20 text-emerald-400 font-mono text-xs font-bold flex items-center justify-center">01</span>
@@ -403,8 +403,8 @@
                 <i class="fa-solid fa-check text-[8px] mr-1"></i>Completed
               </span>
             </div>
-            <h3 class="font-bold text-sm text-slate-100">1. Raw Data Collection</h3>
-            <p class="text-xs text-slate-400 mt-1 line-clamp-2">NCD-RisC Obesity, Diabetes, Physical Inactivity &amp; World Bank Economic CSVs.</p>
+            <h3 class="font-bold text-sm text-slate-100">1. Row Data Collection</h3>
+            <p class="text-xs text-slate-400 mt-1 line-clamp-2">NCD-RisC Obesity, Diabetes, Physical Inactivity &amp; Economic CSVs.</p>
           </button>
 
           <!-- Stage 2: Python Cleaning -->
@@ -448,20 +448,26 @@
         <!-- Workflow Content Drawer Container -->
         <div class="bg-slate-950/80 rounded-xl p-5 border border-slate-800 font-sans relative overflow-hidden">
           
-          <!-- Content 1: Raw Data Details -->
+          <!-- Content 1: Row Data Details -->
           <div id="content-raw-data" class="workflow-content hidden space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-800 pb-3">
               <div>
                 <h4 class="font-bold text-emerald-400 flex items-center space-x-2">
                   <i class="fa-solid fa-database"></i>
-                  <span>Stage 1: Raw Datasets Verification (Completed)</span>
+                  <span>Stage 1: Row Datasets Verification (Completed)</span>
                 </h4>
-                <p class="text-xs text-slate-400">All original CSV source files are verified and cataloged in the repository.</p>
+                <p class="text-xs text-slate-400">All original CSV source files are verified in the <code class="text-slate-300">Row Data</code> folder.</p>
               </div>
-              <a href="https://github.com/Mohamed3mad123/obesity-data-analysis/tree/main/Raw%20Data" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1.5 text-xs text-emerald-400 hover:underline">
-                <span>View Raw Data on GitHub</span>
-                <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
-              </a>
+              <div class="flex items-center space-x-3 text-xs">
+                <a href="https://github.com/Mohamed3mad123/obesity-data-analysis/tree/main/Row%20Data" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1 text-emerald-400 hover:underline">
+                  <span>Row Data Folder</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                </a>
+                <a href="https://github.com/Mohamed3mad123/obesity-data-analysis/blob/main/ROW_DATA_README.md" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1 text-cyan-400 hover:underline">
+                  <span>ROW_DATA_README.md</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                </a>
+              </div>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
@@ -494,8 +500,8 @@
                 </h4>
                 <p class="text-xs text-slate-400">ETL &amp; cleaning by Eslam Houssny Mohamed; Python dashboards by Fayza Mohey El-Dein Mohamed.</p>
               </div>
-              <a href="https://github.com/Mohamed3mad123/obesity-data-analysis/tree/main/Python" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1.5 text-xs text-emerald-400 hover:underline">
-                <span>View Python Scripts on GitHub</span>
+              <a href="https://github.com/Mohamed3mad123/obesity-data-analysis/blob/main/PYTHON_README.md" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1.5 text-xs text-emerald-400 hover:underline">
+                <span>Open PYTHON_README.md on GitHub</span>
                 <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
               </a>
             </div>
@@ -528,8 +534,8 @@ country_names = {<span class="text-emerald-300">'EGY'</span>: <span class="text-
                 </h4>
                 <p class="text-xs text-slate-400">Designed and implemented by Rahma Sayed Mahmoud &amp; Engy Samy Aboubakr in SQL Server.</p>
               </div>
-              <a href="https://github.com/Mohamed3mad123/obesity-data-analysis/tree/main/SQL" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1.5 text-xs text-cyan-400 hover:underline">
-                <span>View SQL Scripts on GitHub</span>
+              <a href="https://github.com/Mohamed3mad123/obesity-data-analysis/blob/main/SQL_README.md" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1.5 text-xs text-cyan-400 hover:underline">
+                <span>Open SQL_README.md on GitHub</span>
                 <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
               </a>
             </div>
@@ -569,10 +575,16 @@ country_names = {<span class="text-emerald-300">'EGY'</span>: <span class="text-
                 </h4>
                 <p class="text-xs text-slate-400">Tableau by Zeinab Adel Mohamed &amp; Engy Samy Aboubakr; Power BI walkthrough by Mohamed Emad Hamdy.</p>
               </div>
-              <a href="https://github.com/Mohamed3mad123/obesity-data-analysis/tree/main/DASHBOARD" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1.5 text-xs text-emerald-400 hover:underline">
-                <span>View Dashboard Folder on GitHub</span>
-                <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
-              </a>
+              <div class="flex items-center space-x-3 text-xs">
+                <a href="https://github.com/Mohamed3mad123/obesity-data-analysis/tree/main/DASHBOARD" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1 text-emerald-400 hover:underline">
+                  <span>DASHBOARD Folder</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                </a>
+                <a href="https://github.com/Mohamed3mad123/obesity-data-analysis/blob/main/Power%20bi" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1 text-amber-400 hover:underline">
+                  <span>Power bi</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                </a>
+              </div>
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
