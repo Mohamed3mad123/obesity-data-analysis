@@ -600,7 +600,7 @@ country_names = {<span class="text-emerald-300">'EGY'</span>: <span class="text-
                   <i class="fa-solid fa-video"></i>
                   <span>Power BI Interactive Walkthrough (Pages 3–5)</span>
                 </div>
-                <p class="text-slate-400 mt-1">Built by <strong>Mohamed Emad Hamdy</strong> — showcased via screen recording featuring custom DAX KPIs, 2030 forecasting, Python anthropometric visuals, and an embedded Arabic HTML/CSS Q&amp;A assistant.</p>
+                <p class="text-slate-400 mt-1">Built by <strong>Mohamed Emad Hamdy</strong> — showcased via walkthrough featuring custom DAX KPIs, 2030 forecasting, Python anthropometric visuals, and an embedded Arabic HTML/CSS Q&amp;A assistant.</p>
               </div>
             </div>
           </div>
@@ -678,10 +678,6 @@ country_names = {<span class="text-emerald-300">'EGY'</span>: <span class="text-
             <span>Part II — Power BI Interactive Dashboards Demo (Mohamed Emad Hamdy)</span>
           </div>
           <div class="flex flex-wrap items-center gap-2">
-            <a href="Screen Recording 2026-12-08 223913.mp4" download class="inline-flex items-center space-x-1.5 text-[11px] font-mono text-amber-300 bg-amber-500/10 border border-amber-500/30 px-2.5 py-0.5 rounded-full hover:bg-amber-500/20">
-              <i class="fa-solid fa-download"></i>
-              <span>Download MP4</span>
-            </a>
             <a href="https://github.com/Mohamed3mad123/obesity-data-analysis/blob/main/Power%20bi" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1.5 text-[11px] font-mono text-cyan-300 bg-cyan-500/10 border border-cyan-500/30 px-2.5 py-0.5 rounded-full hover:bg-cyan-500/20">
               <i class="fa-solid fa-file-lines"></i>
               <span>Power bi</span>
@@ -690,31 +686,35 @@ country_names = {<span class="text-emerald-300">'EGY'</span>: <span class="text-
         </div>
 
         <div class="glass-card rounded-2xl overflow-hidden border border-amber-500/30 shadow-xl shadow-amber-500/5">
-          <!-- Responsive HTML5 Video Player with Fallback -->
-          <div class="bg-slate-950 border-b border-slate-800 relative p-4 text-center">
+          <!-- Responsive Video Player + YouTube Embed Slot -->
+          <div class="bg-slate-950 border-b border-slate-800 relative p-4 text-center space-y-4">
+            <!-- 1) Local MP4 Player -->
             <video id="powerBiVideo" controls preload="metadata" playsinline class="w-full max-h-[560px] mx-auto block bg-black rounded-lg">
               <source src="Screen%20Recording%202026-12-08%20223913.mp4" type="video/mp4">
               <source src="Screen Recording 2026-12-08 223913.mp4" type="video/mp4">
             </video>
 
+            <!-- 2) YouTube Embed (Replace YOUR_VIDEO_ID once uploaded to YouTube) -->
+            <!--
+            <div class="aspect-video w-full max-w-4xl mx-auto rounded-xl overflow-hidden border border-slate-800">
+              <iframe
+                src="https://www.youtube.com/embed/YOUR_VIDEO_ID"
+                title="Power BI Walkthrough"
+                class="w-full h-full"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+              </iframe>
+            </div>
+            -->
+
             <div id="videoFallbackNotice" class="hidden mt-4 p-4 rounded-xl bg-amber-500/10 border border-amber-500/30 text-xs text-amber-200 space-y-2">
               <div class="font-bold flex items-center justify-center space-x-2">
                 <i class="fa-solid fa-triangle-exclamation"></i>
-                <span>تعذر تشغيل الفيديو مباشرة داخل المتصفح (قد يكون بسبب ترميز الفيديو أو حجم الملف أو مساره في GitHub Pages).</span>
+                <span>تعذر تشغيل الفيديو مباشرة من الملف المحلي (قد يكون بسبب ترميز الفيديو أو Git LFS أو مسار الملف).</span>
               </div>
               <p class="text-slate-300">
-                تأكد من رفع <code class="text-amber-300">Screen Recording 2026-12-08 223913.mp4</code> بترميز <strong class="text-slate-100">H.264 (AVC) + AAC</strong> داخل نفس مجلد <code class="text-slate-300">index.html</code> (بدون Git LFS) أو افتحه مباشرة عبر الرابط التالي:
+                ارفع الفيديو على <strong class="text-slate-100">YouTube</strong> واستخدم <code class="text-amber-300">&lt;iframe&gt;</code> بالأعلى، أو حوّل الملف إلى <strong class="text-slate-100">H.264 MP4</strong> في نفس مجلد <code class="text-slate-300">index.html</code>.
               </p>
-              <div class="flex flex-wrap items-center justify-center gap-3 pt-1">
-                <a href="https://github.com/Mohamed3mad123/obesity-data-analysis/blob/main/Screen%20Recording%202026-12-08%20223913.mp4" target="_blank" rel="noopener noreferrer"
-                   class="px-3 py-1.5 rounded-lg bg-amber-500 text-slate-950 font-bold hover:brightness-110">
-                  فتح الفيديو على GitHub
-                </a>
-                <a href="https://github.com/Mohamed3mad123/obesity-data-analysis/blob/main/Power%20bi" target="_blank" rel="noopener noreferrer"
-                   class="px-3 py-1.5 rounded-lg bg-slate-800 text-cyan-300 border border-cyan-500/30 hover:bg-slate-700">
-                  فتح ملف Power bi
-                </a>
-              </div>
             </div>
           </div>
 
